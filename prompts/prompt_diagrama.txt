@@ -1,0 +1,16 @@
+EVIDENCIA DE USO DE INTELIGENCIA ARTIFICIAL
+
+Prompt 2: Elaboración del diagrama de flujo.
+
+Se solicitó a ChatGPT apoyo para elaborar un diagrama de flujo que representara el funcionamiento del juego de adivinanza.
+
+El diagrama debía mostrar:
+- El inicio del programa.
+- La generación de un número aleatorio.
+- La cantidad máxima de intentos.
+- La captura y validación de la respuesta del usuario.
+- Las pistas para indicar si el número secreto es mayor o menor.
+- Las condiciones de victoria o derrota.
+- El final del juego.
+
+El diagrama se realizó utilizando el lenguaje Mermaid y se guardó en la carpeta diagramas del repositorio.
