@@ -1,0 +1,14 @@
+EVIDENCIA DE USO DE INTELIGENCIA ARTIFICIAL
+
+Prompt 3: Revisión y organización del proyecto.
+
+Se solicitó a ChatGPT apoyo para revisar la estructura del proyecto y verificar que los archivos estuvieran organizados correctamente en el repositorio de GitHub.
+
+Se recibió orientación para:
+- Organizar los archivos main.py y utilerias.py.
+- Crear las carpetas capturas, diagramas y prompts.
+- Elaborar y completar el archivo README.md.
+- Documentar el funcionamiento del programa.
+- Organizar las evidencias del desarrollo del proyecto.
+
+La finalidad fue mejorar la presentación y organización del repositorio.
