@@ -1,6 +1,4 @@
 
-# Diagrama de flujo - Juego del Ahorcado
-
 ```mermaid
 flowchart TD
     A([Inicio]) --> B[Inicializar puntuacion y partidas ganadas]
