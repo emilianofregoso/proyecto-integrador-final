@@ -1,0 +1,13 @@
+
+PROMPT 2: CREACION DEL DIAGRAMA
+
+Solicité apoyo para elaborar un diagrama de flujo utilizando Mermaid que representara la lógica del juego del Ahorcado.
+
+El diagrama debía mostrar:
+- Inicio del programa.
+- Selección de categoría y dificultad.
+- Selección de palabra.
+- Ingreso y validación de letras.
+- Control de intentos.
+- Sistema de puntuación.
+- Resultados y finalización del juego.
