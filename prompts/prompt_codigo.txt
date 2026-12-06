@@ -1,0 +1,15 @@
+
+PROMPT 1: DESARROLLO DEL CODIGO
+
+Solicité apoyo para desarrollar un juego interactivo del Ahorcado utilizando Python.
+
+El programa debía incluir:
+- Selección de categorías.
+- Diferentes niveles de dificultad.
+- Palabras aleatorias.
+- Intentos limitados.
+- Validación de letras.
+- Sistema de puntuación.
+- Opción para volver a jugar.
+
+Se organizó el proyecto en dos archivos: main.py y utilerias.py.
