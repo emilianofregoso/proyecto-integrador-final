@@ -1,0 +1,8 @@
+
+PROMPT 3: REVISION DEL PROYECTO
+
+Solicité apoyo para revisar la estructura y organización del proyecto del Ahorcado.
+
+Se verificó la relación entre main.py y utilerias.py, la documentación del README.md y el diagrama de flujo.
+
+También se buscó mantener una estructura organizada y facilitar la comprensión del funcionamiento del programa.
