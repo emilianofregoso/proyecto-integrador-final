@@ -89,3 +89,7 @@ Se utilizó inteligencia artificial como herramienta de apoyo para orientar el d
 ## 🏁 Conclusión
 
 Este proyecto permitió poner en práctica los conocimientos de programación en Python mediante la creación de un juego interactivo. También ayudó a comprender el uso de funciones, ciclos, condicionales y estructuras de datos para desarrollar un programa organizado y funcional.
+
+# Links del video del proyecto
+# Parte 1 https://drive.google.com/file/d/1e5pPTOO5lvLqYLw5_m9WD_l_TDIwMOLB/view?usp=sharing
+# Parte 2 https://drive.google.com/file/d/15LiYH23IK17-bbc7eVkMAvj1iRBML5Ze/view?usp=sharing
